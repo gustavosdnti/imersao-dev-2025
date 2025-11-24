@@ -1,0 +1,15 @@
+[
+{
+    "nome": "JavaScript",
+    "descricao": "O Js é a linguagem do povao.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descricao": "O Python é linguagem da ciencia de dados",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3/"
+}
+
+]
